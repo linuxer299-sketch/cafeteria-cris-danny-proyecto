@@ -20,11 +20,13 @@ Implementar desde cero estructuras de datos fundamentales (arreglos dinámicos, 
 
 ## Clonar el repositorio
 
-Abre una terminal y ejecuta:
+Abre una terminal y ejecuta: (Clonar repo en Linux, macOS o Windows)
 
 ```bash
 git clone https://github.com/linuxer299-sketch/cafeteria-cris-danny-proyecto.git
 cd cafeteria-cris-danny-proyecto
+
+Ejecución en Windows
 
 Abre Visual Studio.
 Selecciona File > New > Project From Existing Code.
