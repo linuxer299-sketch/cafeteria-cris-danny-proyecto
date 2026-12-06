@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Informe tecnico - Sistema de gestion de cafeteria</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2.5cm; color: #222; line-height: 1.35; }
+    h1 { text-align: center; font-size: 22px; }
+    h2 { margin-top: 24px; font-size: 16px; border-bottom: 1px solid #777; }
+    .portada { text-align: center; margin-bottom: 8cm; }
+    .portada h1 { margin-top: 4cm; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #777; padding: 6px; text-align: left; }
+    ul { margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <section class="portada">
+    <h1>Sistema de Gestion de Pedidos de una Cafeteria</h1>
+    <p><strong>Curso:</strong> Organizacion de Archivos y Estructuras de Datos</p>
+    <p><strong>Integrantes:</strong> Cris Vega y Danny Solis</p>
+    <p><strong>Profesor:</strong> Ing. Joshua Granados Loria</p>
+    <p><strong>Universidad Internacional San Isidro Labrador</strong></p>
+    <p><strong>Fecha de entrega:</strong> 8 de diciembre de 2026</p>
+  </section>
+
+  <h2>1. Introduccion</h2>
+  <p>Este proyecto desarrolla una aplicacion de consola en C++ para gestionar el menu de productos y los pedidos de una cafeteria. La informacion se administra exclusivamente en memoria durante la ejecucion.</p>
+
+  <h2>2. Objetivos</h2>
+  <p><strong>Objetivo general:</strong> desarrollar un sistema funcional que aplique estructuras de datos dinamicas y algoritmos de busqueda y ordenamiento en C++.</p>
+  <p><strong>Objetivos especificos:</strong></p>
+  <ul>
+    <li>Implementar arreglos dinamicos, listas enlazadas, pilas, colas y arboles binarios desde cero.</li>
+    <li>Registrar, consultar, ordenar y buscar productos.</li>
+    <li>Administrar pedidos pendientes y procesados con estructuras apropiadas.</li>
+    <li>Documentar y presentar el funcionamiento del sistema.</li>
+  </ul>
+
+  <h2>3. Requerimientos</h2>
+  <table>
+    <tr><th>Tipo</th><th>Requerimiento</th></tr>
+    <tr><td>Funcional</td><td>Registrar productos con codigo, nombre, categoria, precio y disponibilidad.</td></tr>
+    <tr><td>Funcional</td><td>Mostrar y ordenar los productos.</td></tr>
+    <tr><td>Funcional</td><td>Buscar productos mediante busqueda secuencial y binaria.</td></tr>
+    <tr><td>Funcional</td><td>Registrar pedidos y calcular el total automaticamente.</td></tr>
+    <tr><td>Funcional</td><td>Agregar pedidos a una cola FIFO.</td></tr>
+    <tr><td>Funcional</td><td>Procesar pedidos, cambiar su estado y guardarlos en una lista enlazada.</td></tr>
+    <tr><td>Funcional</td><td>Mantener un historial LIFO de operaciones.</td></tr>
+    <tr><td>Funcional</td><td>Organizar productos en un BST por codigo.</td></tr>
+    <tr><td>No funcional</td><td>El codigo debe estar organizado y ser legible.</td></tr>
+    <tr><td>No funcional</td><td>Las estructuras solicitadas deben implementarse desde cero.</td></tr>
+  </table>
+
+  <h2>4. Estructuras de datos utilizadas</h2>
+  <p><strong>Arreglo dinamico:</strong> almacena el menu de productos y permite crecer mediante reasignacion manual.</p>
+  <p><strong>Lista enlazada:</strong> conserva los pedidos procesados y permite agregar, buscar y eliminar nodos modificando los enlaces.</p>
+  <p><strong>Pila:</strong> el historial se inserta y se lee desde la cima, siguiendo el principio LIFO.</p>
+  <p><strong>Cola:</strong> los pedidos pendientes se enlazan de frente a final, siguiendo el principio FIFO.</p>
+  <p><strong>Arbol binario de busqueda:</strong> organiza productos por codigo; el hijo izquierdo contiene valores menores y el derecho valores mayores.</p>
+
+  <h2>5. Algoritmos utilizados</h2>
+  <p><strong>Bubble Sort:</strong> ordena productos por codigo comparando elementos vecinos.</p>
+  <p><strong>Insertion Sort:</strong> ordena productos por nombre desplazando elementos mayores.</p>
+  <p><strong>Selection Sort:</strong> ordena productos por precio seleccionando el menor disponible en cada paso.</p>
+  <p><strong>Busqueda secuencial:</strong> recorre el arreglo hasta encontrar el codigo o nombre solicitado.</p>
+  <p><strong>Busqueda binaria:</strong> divide el arreglo ordenado por codigo para localizar un producto en menos comparaciones.</p>
+
+  <h2>6. Diseno y funcionamiento</h2>
+  <p>El programa presenta un menu principal con opciones para gestionar productos, registrar pedidos, ver la cola, procesar pedidos, consultar estados, visualizar el historial y recorrer el BST. Los datos iniciales permiten ejecutar una demostracion sin configuracion previa.</p>
+  <p><strong>Capturas de pantalla:</strong> insertar aqui las capturas obtenidas durante la demostracion funcional: gestion de productos, registro de pedido, procesamiento FIFO, historial y recorridos del arbol.</p>
+
+  <h2>7. Conclusiones</h2>
+  <p>El proyecto permite relacionar las estructuras de datos con problemas reales y comprobar que la seleccion de una estructura debe responder al tipo de operaciones requeridas. La cola garantiza el orden de atencion, la pila conserva el historial mas reciente primero y el BST permite organizar y buscar productos por codigo.</p>
+
+  <h2>8. Uso de inteligencia artificial</h2>
+  <p><strong>Herramienta:</strong> Copilot SDK en VS Code.</p>
+  <p><strong>Uso:</strong> apoyo para organizar el codigo, implementar estructuras, depurar errores y redactar README e informe.</p>
+  <p><strong>Validacion:</strong> los integrantes deben revisar, entender y probar el codigo completo antes de entregarlo.</p>
+
+  <h2>9. Repositorio</h2>
+  <p>Agregar aqui el enlace publico de GitHub una vez creado el repositorio.</p>
+
+  <h2>10. Referencias</h2>
+  <p>El proyecto se basa en los contenidos desarrollados durante el curso de Organizacion de Archivos y Estructuras de Datos y en el enunciado entregado por el profesor.</p>
+</body>
+</html>
