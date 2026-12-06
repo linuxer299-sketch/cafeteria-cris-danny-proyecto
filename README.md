@@ -1,10 +1,10 @@
 # Sistema de Gestión de Pedidos de una Cafetería
 
 ## Integrantes
-- Cris Vega
-- Danny Solis
+- Cristhofer Vega Ureña
+- Danny Solis Reyes
 
-## Descripción breve del sistema
+## Descripción del sistema
 Aplicación de consola desarrollada en C++ para administrar el catálogo de productos y gestionar los pedidos de clientes de una cafetería. Toda la información se administra dinámicamente en memoria RAM durante la ejecución del programa.
 
 ## Objetivo del proyecto
