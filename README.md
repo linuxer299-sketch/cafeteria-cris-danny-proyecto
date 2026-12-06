@@ -18,33 +18,28 @@ Implementar desde cero estructuras de datos fundamentales (arreglos dinámicos, 
 - Terminal, CMD o PowerShell.
 - Sistema operativo Windows, Linux o macOS.
 
-## Instrucciones para clonar el repositorio
-1. Abre una terminal o consola y ejecuta:
-```bash
-git clone https://github.com
-cd TU_REPOSITORIO
-```
-*(Nota: Reemplaza la URL anterior con el enlace real de este repositorio).*
+## Clonar el repositorio
 
-## Instrucciones para compilar y ejecutar el programa
+Abre una terminal y ejecuta:
 
-### En Windows (CMD / PowerShell)
-1. Compila el código fuente:
 ```bash
-g++ -std=c++11 -Wall -Wextra -pedantic Proyecto_Final_Estructuras_CrisVega_DannySolis.cpp -o cafeteria.exe
-```
-2. Ejecuta el programa:
-```bash
-cafeteria.exe
-```
-*( PowerShell, ejecuta `.\cafeteria.exe`).*
+git clone https://github.com/linuxer299-sketch/cafeteria-cris-danny-proyecto.git
+cd cafeteria-cris-danny-proyecto
 
-### En Linux (Pop!_OS / Ubuntu)
-1. Compila el código fuente:
-```bash
-g++ -std=c++11 -Wall -Wextra -pedantic Proyecto_Final_Estructuras_CrisVega_DannySolis.cpp -o cafeteria
+Abre Visual Studio.
+Selecciona File > New > Project From Existing Code.
+Elige Visual C++ y selecciona la carpeta donde clonaste el repositorio.
+Indica los tipos de archivo *.cpp;*.h.
+Selecciona Console application project y termina el asistente.
+En Visual Studio, selecciona Build > Build Solution.
+Ejecuta con Debug > Start Without Debugging o pulsa Ctrl+F5
 ```
-2. Ejecuta el programa:
-```bash
-./cafeteria
-```
+2. Ejecuta el programa en Linux Ubuntu/Pop!_OS:
+g++ -std=c++11 -Wall -Wextra -pedantic \
+  main.cpp Menus.cpp Algoritmos.cpp Utilidades.cpp \
+  Cola.cpp ListaEnlazada.cpp ArbolBST.cpp \
+  -o cafeteria
+  ##Ejecutar programa con:
+  ./cafeteria
+
+
